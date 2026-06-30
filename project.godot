@@ -1,0 +1,17 @@
+; Engine configuration file.
+; SceneVault — drop-in scene transition manager for Godot 4.
+
+config_version=5
+
+[application]
+
+config/name="SceneVault"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[autoload]
+
+SceneVault="*res://addons/scene_vault/scene_vault.gd"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/scene_vault/plugin.cfg")
